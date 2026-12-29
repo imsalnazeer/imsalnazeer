@@ -1,0 +1,41 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#100B20"/>
+    <stop offset=".5" stop-color="#281444"/>
+    <stop offset="1" stop-color="#090D1D"/>
+  </linearGradient>
+  <linearGradient id="glow">
+    <stop stop-color="#9B4DFF"/>
+    <stop offset="1" stop-color="#F0A5FF"/>
+  </linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="310" fill="url(#bg)"/>
+<circle cx="600" cy="145" r="190" fill="#8D36D9" opacity=".17" filter="url(#blur)"/>
+<g fill="#D7B2FF">
+  <circle cx="80" cy="55" r="2"/><circle cx="170" cy="95" r="3"/>
+  <circle cx="310" cy="38" r="2"/><circle cx="430" cy="72" r="2"/>
+  <circle cx="760" cy="55" r="3"/><circle cx="910" cy="80" r="2"/>
+  <circle cx="1040" cy="38" r="2"/><circle cx="1120" cy="100" r="3"/>
+</g>
+<g fill="#643A91" opacity=".8">
+  <path d="M0 140 Q70 80 140 140 Q190 90 250 140 L280 170 H0Z"/>
+  <path d="M880 145 Q960 80 1030 140 Q1100 85 1200 145 V185 H880Z"/>
+</g>
+<g fill="#110D22">
+  <path d="M0 235h65v-65h25v65h30v-95h42v95h30v-55h35v55h35v-115h55v115h40v75H0Z"/>
+  <path d="M720 235h45v-65h35v65h35v-100h55v100h30v-65h40v65h30v-125h55v125h35v-80h40v80h45v75H720Z"/>
+</g>
+<g fill="#C28BFF" opacity=".65">
+  <path d="M80 190h12v12H80zm32 0h12v12h-12zm80-35h12v12h-12zm75 25h12v12h-12zm620 20h12v12h-12zm80-35h12v12h-12zm85 30h12v12h-12z"/>
+</g>
+<path d="M0 267 Q300 245 600 268 Q900 245 1200 265 V310 H0Z" fill="#0B0A18"/>
+<text x="600" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="53" font-weight="bold" letter-spacing="5" fill="#FFFFFF">IMSAL NAZEER</text>
+<text x="600" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" letter-spacing="4" fill="#DDB5FF">SOFTWARE ENGINEER | WEB DEVELOPER</text>
+<text x="600" y="211" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-style="italic" fill="#E8C9FF">Dream • Code • Create • Grow</text>
+<rect x="410" y="235" width="380" height="34" rx="17" fill="#281747" stroke="#B66BFF"/>
+<text x="600" y="257" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#FFFFFF">C++  ✦  WEB DEVELOPMENT  ✦  GITHUB</text>
+</svg>
+
