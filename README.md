@@ -79,30 +79,34 @@ I'm a Software Engineering learner interested in programming, software developme
 <div align="center">
 
 <a href="https://github.com/imsalnazeer/ExpenseTracker">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=imsalnazeer&repo=ExpenseTracker&theme=tokyonight&hide_border=true&bg_color=100B1B&title_color=C99AFF"/>
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=imsalnazeer&repo=ExpenseTracker&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&text_color=D8CBE8&icon_color=C084FC&border_color=704A91" width="32%" />
 </a>
 
 <a href="https://github.com/imsalnazeer/Game">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=imsalnazeer&repo=Game&theme=tokyonight&hide_border=true&bg_color=100B1B&title_color=C99AFF"/>
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=imsalnazeer&repo=Game&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&text_color=D8CBE8&icon_color=C084FC&border_color=704A91" width="32%" />
 </a>
 
-<a href="https://github.com/imsalnazeer/ltminan">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=imsalnazeer&repo=ltminan&theme=tokyonight&hide_border=true&bg_color=100B1B&title_color=C99AFF"/>
+<a href="https://github.com/imsalnazeer/Itminan">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=imsalnazeer&repo=Itminan&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&text_color=D8CBE8&icon_color=C084FC&border_color=704A91" width="32%" />
 </a>
 
 </div>
 
+
+
 ---
+
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=imsalnazeer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=100B1B&title_color=C99AFF&icon_color=B77AFF"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=imsalnazeer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&icon_color=C084FC&text_color=D8CBE8&border_color=704A91" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imsalnazeer&layout=compact&theme=tokyonight&hide_border=true&bg_color=100B1B&title_color=C99AFF"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=imsalnazeer&layout=compact&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&text_color=D8CBE8&border_color=704A91&langs_count=6" />
 
 </div>
+
 
 ---
 
