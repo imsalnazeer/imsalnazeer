@@ -74,24 +74,52 @@ I'm a Software Engineering learner interested in programming, software developme
 
 ---
 
+
 ## 📂 Featured Projects
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
 <a href="https://github.com/imsalnazeer/ExpenseTracker">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=imsalnazeer&repo=ExpenseTracker&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&text_color=D8CBE8&icon_color=C084FC&border_color=704A91" width="32%" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=imsalnazeer&repo=ExpenseTracker&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&text_color=D8CBE8&icon_color=C084FC" width="100%"/>
 </a>
 
-<a href="https://github.com/imsalnazeer/Game">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=imsalnazeer&repo=Game&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&text_color=D8CBE8&icon_color=C084FC&border_color=704A91" width="32%" />
-</a>
+**💻 Expense Tracker**
+
+<sub>A C++ personal expense tracking application built to manage and organize expenses.</sub>
+
+<img src="https://img.shields.io/badge/C%2B%2B-8B5CF6?style=flat-square&logo=cplusplus&logoColor=white"/>
+
+<br/>
+
+<a href="https://github.com/imsalnazeer/ExpenseTracker">Explore Project ↗</a>
+
+</td>
+
+<td width="50%" align="center" valign="top">
 
 <a href="https://github.com/imsalnazeer/Itminan">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=imsalnazeer&repo=Itminan&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&text_color=D8CBE8&icon_color=C084FC&border_color=704A91" width="32%" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=imsalnazeer&repo=Itminan&theme=tokyonight&hide_border=true&bg_color=130D20&title_color=D9B3FF&text_color=D8CBE8&icon_color=C084FC" width="100%"/>
 </a>
 
-</div>
+**🌐 Itminan**
 
+<sub>A web-based project developed using HTML, showcasing website development and practical frontend skills.</sub>
+
+<img src="https://img.shields.io/badge/HTML5-8B5CF6?style=flat-square&logo=html5&logoColor=white"/>
+
+<br/>
+
+<a href="https://github.com/imsalnazeer/Itminan">Explore Project ↗</a>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 
 ---
